@@ -1,3 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 60" width="1200" height="60" role="img" aria-label="toolbox"><style>.s{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-weight:700}.m{font-family:Consolas,Menlo,monospace}
-.f{stroke-dasharray:6 10;animation:f 1.6s linear infinite}@keyframes f{to{stroke-dashoffset:-32}}
-.p{animation:p 2.4s ease-in-out infinite}@keyframes p{50%{opacity:.2}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect width="1200" height="60" rx="12" fill="#090B0A"/><text class="m" x="24" y="39" font-size="24" fill="#F1F3EC" ><tspan fill="#B5F36B">$</tspan> toolbox</text><path class="f" d="M420 31H1170" stroke="#B5F36B" stroke-width="3"/></svg>
