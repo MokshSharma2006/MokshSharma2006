@@ -1,10 +1,12 @@
-# Moksh Sharma
+<img src="./signal-header.svg" width="100%" alt="Moksh Sharma — Cybersecurity and Embedded Systems">
 
 I build security tools and embedded systems. I’m especially interested in how software decides whether to trust an incoming message, from a parking sensor reading to an API request.
 
 I’m studying cybersecurity as part of my BCA at Bennett University, class of 2027.
 
 [Portfolio](https://mokshsharma.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/moksh-s2006) · [Email](mailto:mokshsharma0910@gmail.com)
+
+<img src="./signal-divider.svg" width="100%" alt="">
 
 ## Selected projects
 
