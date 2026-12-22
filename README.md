@@ -27,7 +27,7 @@ I’m a BCA student at Bennett University (expected 2027) working where security
 <a href="https://github.com/MokshSharma2006/Smart-City-Simulation"><img src="assets/city.svg" alt="Smart City IoT" width="49%"></a>
 <a href="https://github.com/MokshSharma2006/Cyber-Grid"><img src="assets/grid.svg" alt="Cyber-Grid" width="49%"></a>
 <a href="https://github.com/MokshSharma2006/Traffic-Management-System"><img src="assets/traffic.svg" alt="Traffic and ANPR" width="49%"></a>
-<a href="https://gitropoliss.vercel.app"><img src="assets/gitro.svg" alt="Gitropolis" width="49%"></a>
+<a href="https://www.gitropolis.me"><img src="assets/gitro.svg" alt="Gitropolis" width="49%"></a>
 </p>
 
 **More builds:** [AI Fraud Detection](https://github.com/MokshSharma2006/AI_Fraud_Detection) · [Assignment Portal](https://github.com/MokshSharma2006/LMS-System) · [Passive Wi-Fi/BLE Sniffer](https://github.com/MokshSharma2006/WiFi-BLE-Sniffer)
