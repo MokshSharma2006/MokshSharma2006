@@ -22,7 +22,7 @@ I’m a BCA student at Bennett University (expected 2027) working where security
 <img src="assets/h-projects.svg" alt="Featured projects" width="100%">
 
 <p align="center">
-<a href="https://github.com/MokshSharma2006/Linux-Audit-Tool_V4.0"><img src="assets/audit.svg" alt="Linux Audit Tool" width="49%"></a>
+<a href="https://github.com/MokshSharma2006/Linux-Audit-Tool"><img src="assets/audit.svg" alt="Linux Audit Tool" width="49%"></a>
 <a href="https://github.com/MokshSharma2006/Post-Quantum-Intelligent-API-Gateway"><img src="assets/pqc.svg" alt="Post-Quantum Gateway" width="49%"></a>
 <a href="https://github.com/MokshSharma2006/Smart-City-Simulation"><img src="assets/city.svg" alt="Smart City IoT" width="49%"></a>
 <a href="https://github.com/MokshSharma2006/Cyber-Grid"><img src="assets/grid.svg" alt="Cyber-Grid" width="49%"></a>
